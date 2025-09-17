@@ -2,6 +2,6 @@
 This project focuses on **crowd counting** using computer vision and deep learning techniques. The goal is to estimate the number of people in an image or video frame, which can be applied in areas such as public safety, event monitoring, and crowd management analytics.
 
 ## Source Code & Large Files
-Due to file size limitations, the complete source code and large dependencies are hosted on Google Drive:
+Due to file size limitations, the complete source code are hosted on Google Drive:
 
-[Download Source Code & Files](https://drive.google.com/file/d/1jtnKOSZY1rxc_ma3OM_fP9fYoCAb7M2b/view?usp=sharing)
+[Download Source Code](https://drive.google.com/file/d/1jtnKOSZY1rxc_ma3OM_fP9fYoCAb7M2b/view?usp=sharing)
