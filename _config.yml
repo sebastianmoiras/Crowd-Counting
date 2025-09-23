@@ -1,5 +1,8 @@
 title: "Crowd Counting"
 description: >
-  Data Science Student @ Binus University
-
+  Deep learning project to estimate the number of people in images
+  using computer vision and density map generation.
+author: "Jonathan Sebastian Moiras"
+github_username: sebastianmoiras
+show_downloads: false
 theme: jekyll-theme-minimal
