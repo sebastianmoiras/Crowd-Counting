@@ -1,4 +1,4 @@
-# Crowd Counting
+# Project Description
 
 This project focuses on crowd counting using computer vision and deep learning techniques. 
 The goal is to estimate the number of people in an image or video frame, which can be applied in areas such as public safety, event monitoring, and crowd management analytics.
